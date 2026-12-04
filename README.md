@@ -25,39 +25,25 @@ I enjoy understanding how technologies work together to build, manage and mainta
 - Completed technical training in IT infrastructure and multi-cloud technologies.
 
 ## 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-**Operating Systems**
-- Windows
-- Linux
+**Operating Systems:** Windows, Linux
 
-**Networking & Infrastructure**
-- Networking Fundamentals
-- Virtualization
-- Storage Management
-- Backup & Recovery
+**Networking:** Networking Fundamentals
 
-**Programming & Scripting**
-- Python
-- PowerShell
+**Infrastructure:** Virtualization, Storage Management, Backup & Recovery
 
-**Database**
-- SQL
-- Database Fundamentals
+**Programming & Scripting:** Python, PowerShell
 
-**IT Operations**
-- ITIL
-- Monitoring Tools
-- Middleware
+**Database:** Database Fundamentals, SQL
 
-**Data Analytics**
-- Microsoft Excel
-- Power BI
-- Pandas
-- NumPy
+**IT Operations:** ITIL, Monitoring Tools, Middleware
 
-**Version Control**
-- Git
-- GitHub
+**Excel & Reporting:** Power Pivot, Power Query, DAX, Pivot Tables, Lookup Functions, Conditional Formatting, Dashboarding
+
+**Business Intelligence:** Power BI, Dashboards, DAX Measures, Data Modeling, KPI Cards, Drill-through, Data Visualization
+
+**Tools:** GitHub, Jupyter Notebook, Google Sheets, MS PowerPoint
   
 ## Projects
 ### Sales Performance Dashboard
