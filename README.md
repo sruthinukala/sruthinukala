@@ -1,8 +1,64 @@
 # Hi, I'm Sruthi Nukala 👋
+### Analyst Trainee at Cognizant | CIS – Multi-Cloud | IT Infrastructure & Technology
 
-## About Me
+## 👩‍💻 About Me
 
-I am a B.Com graduate (2025) with a strong interest in Data Analytics and Business Intelligence. Skilled in Excel, SQL, Power BI, and Python, I enjoy transforming raw data into actionable insights through data analysis, visualization, and dashboard development. By combining business knowledge with analytical skills, I aim to solve real-world business problems using data-driven decision making.
+I am a B.Com graduate (2025), currently working as an **Analyst Trainee at Cognizant**, with training in the **CIS – Multi-Cloud domain**.
+
+I have a strong interest in IT Infrastructure, Cloud Computing and emerging technologies. My technical learning spans operating systems, networking, virtualization, storage, backup and automation.
+
+- 🏢 Currently working at Cognizant as an Analyst Trainee.
+- ☁️ Trained in the CIS – Multi-Cloud domain.
+- 🖥️ Knowledge of Windows, Linux and Networking.
+- ⚙️ Familiar with Python, PowerShell and Database Fundamentals.
+- 🔍 Exposure to Virtualization, Storage & Backup, ITIL, Monitoring Tools and Middleware.
+- 🌱 Continuously learning and developing my technical skills through practical exploration.
+
+I enjoy understanding how technologies work together to build, manage and maintain IT infrastructure.
+
+## 💼 Professional Experience
+
+**Cognizant | Analyst Trainee**
+
+- Domain: CIS – Multi-Cloud
+- Currently employed at Cognizant.
+- Completed technical training in IT infrastructure and multi-cloud technologies.
+
+## 🛠️ Technical Skills
+
+**Operating Systems**
+- Windows
+- Linux
+
+**Networking & Infrastructure**
+- Networking Fundamentals
+- Virtualization
+- Storage Management
+- Backup & Recovery
+
+**Programming & Scripting**
+- Python
+- PowerShell
+
+**Database**
+- SQL
+- Database Fundamentals
+
+**IT Operations**
+- ITIL
+- Monitoring Tools
+- Middleware
+
+**Data Analytics**
+- Microsoft Excel
+- Power BI
+- Pandas
+- NumPy
+
+**Version Control**
+- Git
+- GitHub
+  
 ## Projects
 ### Sales Performance Dashboard
 Built using Excel, Power Query, Power Pivot and DAX.
@@ -10,12 +66,12 @@ Built using Excel, Power Query, Power Pivot and DAX.
 ### Data Analytics Portfolio
 Personal portfolio website showcasing projects and skills.
 
-## Tools & Technologies
+## 🏆 Certifications
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- **Microsoft Learn** – Power BI Learning Modules
+- **TCS** – Data Visualization
+- **Deloitte** – Data Analytics Virtual Internship
+- **IBM SkillsBuild** – Communicating with Impact
 
 ## Connect With Me
 
