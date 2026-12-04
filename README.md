@@ -25,7 +25,6 @@ I enjoy understanding how technologies work together to build, manage and mainta
 - Completed technical training in IT infrastructure and multi-cloud technologies.
 
 ## 🛠️ Technical Skills
-## 🛠️ Technical Skills
 
 **Operating Systems:** Windows, Linux
 
